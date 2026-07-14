@@ -24,7 +24,7 @@ const contenedor = document.getElementById("lista-regalos");
 regalos.forEach(regalo => {
 
     const mensaje = encodeURIComponent(
-        `Hola My Rey 👋, quiero regalarte: ${regalo.nombre}`
+        `Hola Ibonchi 👋, quiero regalarte: ${regalo.nombre}`
     );
 
     contenedor.innerHTML += `
