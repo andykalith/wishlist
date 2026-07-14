@@ -37,12 +37,12 @@ header p {
 
 /* Decoración */
 
-header::after {
+/*header::after {
     content: "🍒 ✨ 🍒";
     display: block;
     margin-top: 15px;
     font-size: 28px;
-}
+}*/
 
 
 /* Lista de regalos */
@@ -137,17 +137,32 @@ header::after {
 
 /* Link producto */
 
-.producto {
+.btn-producto {
 
     display: block;
 
     margin-top: 15px;
 
+    background: #ffd1da;
+
     color: #9b1c31;
+
+    padding: 12px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
 
     font-weight: bold;
 
-    text-decoration: none;
+    transition: 0.3s;
+
+}
+
+
+.btn-producto:hover {
+
+    background: #ffb6c5;
 
 }
 
