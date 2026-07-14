@@ -1,0 +1,217 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #fff7f8;
+    color: #4a1f2b;
+}
+
+
+/* Portada */
+
+header {
+    text-align: center;
+    padding: 30px 10px;
+    margin-bottom: 35px;
+}
+
+
+header h1 {
+    font-size: 42px;
+    color: #9b1c31;
+    margin: 0;
+    font-weight: 700;
+}
+
+
+header p {
+    margin-top: 15px;
+    font-size: 20px;
+    color: #6d4a52;
+}
+
+
+/* Decoración */
+
+header::after {
+    content: "🍒 ✨ 🍒";
+    display: block;
+    margin-top: 15px;
+    font-size: 28px;
+}
+
+
+/* Lista de regalos */
+
+#lista-regalos {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(260px, 1fr));
+
+    gap: 25px;
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+
+/* Tarjetas */
+
+.card {
+
+    background: white;
+
+    border-radius: 22px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    border: 1px solid #ffd1da;
+
+    box-shadow:
+    0 10px 25px rgba(155,28,49,0.12);
+
+    transition: all 0.3s ease;
+
+}
+
+
+.card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+    0 15px 30px rgba(155,28,49,0.2);
+
+}
+
+
+/* Imagen */
+
+.card img {
+
+    width: 100%;
+
+    height: 230px;
+
+    object-fit: contain;
+
+    border-radius: 15px;
+
+}
+
+
+/* Nombre del regalo */
+
+.card h2 {
+
+    color: #9b1c31;
+
+    font-size: 22px;
+
+    margin-top: 20px;
+
+}
+
+
+/* Precio */
+
+.card p {
+
+    font-size: 18px;
+
+    color: #333;
+
+    font-weight: bold;
+
+}
+
+
+/* Link producto */
+
+.producto {
+
+    display: block;
+
+    margin-top: 15px;
+
+    color: #9b1c31;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+}
+
+
+/* Botón reservar */
+
+.btn {
+
+    display: block;
+
+    margin-top: 15px;
+
+    background: #9b1c31;
+
+    color: white;
+
+    padding: 13px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+
+.btn:hover {
+
+    background: #751425;
+
+}
+
+
+/* Footer */
+
+footer {
+
+    text-align: center;
+
+    margin-top: 50px;
+
+    font-size: 18px;
+
+    color: #9b1c31;
+
+}
+
+
+/* Móvil */
+
+@media(max-width:600px){
+
+    header h1 {
+
+        font-size: 32px;
+
+    }
+
+
+    header p {
+
+        font-size: 17px;
+
+    }
+
+}
